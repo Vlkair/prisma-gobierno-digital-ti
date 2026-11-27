@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "skills": {
+    "citation-verification": {
+      "source": "KalarisLabs/research-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/citation-verification/SKILL.md",
+      "computedHash": "b08170ceed6c5e72ed7748a7e68839225f81bb10074ea35e07a8236e773e2677"
+    },
+    "database-lookup": {
+      "source": "KalarisLabs/research-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/database-lookup/SKILL.md",
+      "computedHash": "209c0e43df9b6a4805c680dcea2126e0b00d323016d3b1e83c7a6b9527cec206"
+    },
+    "literature-review": {
+      "source": "KalarisLabs/research-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/literature-review/SKILL.md",
+      "computedHash": "b6ff0219f5e1c6b34f850baf2c3ddc4fac7ac61b4d38c154d005a4b24f74ba88"
+    },
+    "scientific-writing": {
+      "source": "KalarisLabs/research-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/scientific-writing/SKILL.md",
+      "computedHash": "c7606b99b7deb97b14f0a83407dd2a434f34bf5641057ced8fc2bcd1fa5fd849"
+    },
+    "systematic-review-prisma": {
+      "source": "KalarisLabs/research-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/systematic-review-prisma/SKILL.md",
+      "computedHash": "a943432e788e94610ffc4956c8e0f99320efa7b28877565fc39bdca3077d7136"
+    },
+    "unslop-academic-writing": {
+      "source": "KalarisLabs/research-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/unslop-academic-writing/SKILL.md",
+      "computedHash": "93f95e2635caa231edc5920ac870741a7833d5820a7b1916c17435e0d4bc952a"
+    }
+  }
+}
